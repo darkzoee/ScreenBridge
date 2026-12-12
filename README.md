@@ -4,7 +4,7 @@
 
 **[下载 ScreenBridge v2.2.2 · Windows 单文件版](https://github.com/darkzoee/ScreenBridge/raw/refs/tags/v2.2.2/ScreenBridge.exe)**
 
-无需安装。建议使用 Windows 10 版本 1703 或更高版本，并安装 .NET Framework 4.8。
+支持 Windows 10 / 11，免安装，下载后双击即可运行。若提示缺少运行环境，请安装 .NET Framework 4.8。
 
 ## 快速开始
 
